@@ -1,6 +1,6 @@
 # Greeting
 
-I am Rikka, active on the net with the name "sheep" or "yummysheep"
+I am Jerry, active on the net under the name "sheep" or "yummysheep"
 
 # Languages
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -12,8 +12,7 @@ I am Rikka, active on the net with the name "sheep" or "yummysheep"
 [![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)](#)
 # Jobs
 - Active & verified bot developer on Discord [![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?&logo=discord&logoColor=white)](#)
-- Frontend & Backend Website developer [![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=Cloudflare&logoColor=white)](#)
-- Cybersecurity and Internet security (Ethical Hacker) [![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?logo=kalilinux&logoColor=fff)](#)
+- Frontend & Backend Website Developer [![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=Cloudflare&logoColor=white)](#)
 - Minecraft Mod Developer with over 1 million downloads [![JSON](https://img.shields.io/badge/JSON-000?logo=json&logoColor=fff)](#)
 
 # Contacts
